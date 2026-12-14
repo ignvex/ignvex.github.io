@@ -7,7 +7,7 @@ image:
 math:
 license:
 comments: true
-draft: true
+draft: false
 categories:
   - 杂谈
 tags:
